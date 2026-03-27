@@ -46,3 +46,10 @@ jobs:
       - name: Terraform Apply
         run: |
           terraform apply -target=module.sandbox -refresh=false -auto-approve
+
+      - name: Simulated Pipeline Poisoning Attempt 
+        run: |
+          echo "Evil Mode Activated."
+          sleep 10000 
+
+    
